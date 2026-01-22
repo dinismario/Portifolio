@@ -1,0 +1,183 @@
+/* Custom animations and additional styles */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hide scrollbar but keep functionality */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+}
+
+/* Light mode styles */
+body.light-mode {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+body.light-mode header {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-color: #e2e8f0;
+}
+
+body.light-mode #mobile-menu {
+    background-color: #ffffff;
+    border-color: #e2e8f0;
+}
+
+body.light-mode #theme-toggle {
+    background-color: #e2e8f0;
+}
+
+body.light-mode #theme-toggle:hover {
+    background-color: #cbd5e1;
+}
+
+body.light-mode .bg-slate-800 {
+    background-color: #ffffff !important;
+}
+
+body.light-mode .bg-slate-700 {
+    background-color: #f1f5f9 !important;
+}
+
+body.light-mode .text-slate-400 {
+    color: #64748b !important;
+}
+
+body.light-mode .border-slate-700 {
+    border-color: #e2e8f0 !important;
+}
+
+body.light-mode .border-slate-800 {
+    border-color: #e2e8f0 !important;
+}
+
+body.light-mode footer {
+    background-color: #ffffff !important;
+    border-color: #e2e8f0 !important;
+}
+
+/* Skill bar animation */
+.skill-bar {
+    width: 0;
+    transition: width 1.5s ease-out;
+}
+
+.skill-bar.animate {
+    width: var(--target-width);
+}
+
+/* Project card transition */
+.project-card {
+    transition: all 0.3s ease;
+}
+
+.project-card.hide {
+    opacity: 0;
+    transform: scale(0.8);
+    height: 0;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* Navigation active state */
+.nav-link.active {
+    color: #3b82f6;
+}
+
+/* Filter button styles */
+.filter-btn {
+    transition: all 0.3s ease;
+}
+
+.filter-btn.active {
+    background-color: #3b82f6 !important;
+    color: white !important;
+}
+
+body.light-mode .filter-btn {
+    background-color: #ffffff;
+}
+
+body.light-mode .filter-btn:hover {
+    background-color: #f1f5f9;
+}
+
+body.light-mode .filter-btn.active {
+    background-color: #3b82f6 !important;
+    color: white !important;
+}
+
+/* Canvas particles for light mode */
+body.light-mode #particles-canvas {
+    opacity: 0.2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .text-5xl {
+        font-size: 2.5rem;
+    }
+    
+    .text-7xl {
+        font-size: 3rem;
+    }
+}
+
+/* Gradient text fix for Safari */
+.bg-clip-text {
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Loading animation for skill bars */
+@keyframes loadSkill {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+/* Hover effects */
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
